@@ -52,13 +52,18 @@ const ResultGrid = () => {
     if(loading) return <h1>Loading...</h1>
 
   return (
-    <div className = 'flex h-[80%] flex-wrap gap-5 overflow-auto px-3 rounded'>
-      {results.map((item, idx)=>{
-        return <div key={idx}>
-            <ResultCard item={item}/>
-            </div>
-      })}
-    </div>
+    <div className="flex h-[80%] flex-wrap gap-3 md:gap-5 overflow-auto px-3 rounded">
+    {results.map((item, idx) => {
+      return (
+        <div 
+          key={idx}
+          className="w-[calc(50%-6px)] sm:w-[220px] md:w-[280px]"
+        >
+          <ResultCard item={item}/>
+        </div>
+      )
+    })}
+  </div>
   );
 }
 

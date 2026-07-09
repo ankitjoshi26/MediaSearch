@@ -14,7 +14,7 @@ const ResultCard = ({item}) => {
   
   
   return (
-    <div className = 'w-70 bg-white h-80 rounded relative overflow-hidden'>
+    <div className="w-full bg-white h-60 md:h-80 rounded relative overflow-hidden">
       <a className = "h-full" target = "_blank" href = {item.url}>
         {item.type == 'photo' ? <img className = 'h-full w-full object-cover object-full ' src = {item.src}/> : ''}    
         {item.type == 'video' ? <video className = 'h-full w-full object-cover object-full ' autoPlay loop muted src = {item.src}/> : ''}
